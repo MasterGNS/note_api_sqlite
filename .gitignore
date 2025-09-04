@@ -1,0 +1,123 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+logs
+*.log
+logs/*.log
+npm-debug.log*
+yarn-debug.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+.env.*.local
+backend/.env
+frontend/.env
+.backup.env
+
+# Build outputs
+/dist
+/build
+/out
+/.parcel-cache
+/.next
+/.vite
+
+# TypeScript
+*.tsbuildinfo
+
+# NestJS / backend
+/backend/dist
+/backend/node_modules
+/backend/.cache
+/backend/coverage
+/backend/tsconfig.tsbuildinfo
+
+# Frontend
+/frontend/dist
+/frontend/node_modules
+/frontend/.cache
+/frontend/.idea
+/frontend/.vscode
+
+# TypeORM / databases
+/data/
+*.sqlite
+*.sqlite3
+*.db
+**/data/*.db
+**/data/*.sqlite
+**/data/*.sqlite3
+ormconfig.*.js
+ormconfig.*.ts
+
+# SQLite DB file used in dev
+backend/data/sqlite.db
+data/sqlite.db
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Coverage
+coverage/
+.jest/
+.nyc_output
+
+# Tests
+/coverage
+/nyc_output
+/coverage-final.json
+
+# Docker (project no longer uses docker, but ignore leftover files)
+docker-compose.override.yml
+Dockerfile*
+.docker/
+
+# Mac/Linux swap, temp
+*~
+*.swp
+*.swo
+
+# Certificates, keys
+*.pem
+*.key
+*.p12
+
+# Misc
+*.tgz
+*.log.*
+.env.local
+.env.production
+
+# Secret managers / editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Generated API docs / swagger
+swagger.json
+swagger.yaml
+docs/
+
+# Optional: exclude archives you may produce
+*.zip
